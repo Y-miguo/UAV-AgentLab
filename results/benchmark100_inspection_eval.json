@@ -1,0 +1,230 @@
+{
+  "task_count": 20,
+  "success_count": 20,
+  "success_rate": 1.0,
+  "safety_failure_count": 0,
+  "average_flight_time_sec": 39.6625,
+  "average_path_length_m": 198.31599999999997,
+  "results": [
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_001.json",
+      "mission_id": "b100_inspection_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 38.43,
+      "path_length_m": 192.15,
+      "battery_used_percent": 3.84,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_002.json",
+      "mission_id": "b100_inspection_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.22,
+      "path_length_m": 196.08,
+      "battery_used_percent": 3.92,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_003.json",
+      "mission_id": "b100_inspection_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 40.0,
+      "path_length_m": 200.02,
+      "battery_used_percent": 4.0,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_004.json",
+      "mission_id": "b100_inspection_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 40.79,
+      "path_length_m": 203.96,
+      "battery_used_percent": 4.08,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_005.json",
+      "mission_id": "b100_inspection_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.58,
+      "path_length_m": 197.9,
+      "battery_used_percent": 3.96,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_006.json",
+      "mission_id": "b100_inspection_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 40.37,
+      "path_length_m": 201.85,
+      "battery_used_percent": 4.04,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_007.json",
+      "mission_id": "b100_inspection_007",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 38.44,
+      "path_length_m": 192.22,
+      "battery_used_percent": 3.84,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_008.json",
+      "mission_id": "b100_inspection_008",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.23,
+      "path_length_m": 196.15,
+      "battery_used_percent": 3.92,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_009.json",
+      "mission_id": "b100_inspection_009",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 40.02,
+      "path_length_m": 200.08,
+      "battery_used_percent": 4.0,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_010.json",
+      "mission_id": "b100_inspection_010",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 38.8,
+      "path_length_m": 194.02,
+      "battery_used_percent": 3.88,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_011.json",
+      "mission_id": "b100_inspection_011",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.59,
+      "path_length_m": 197.96,
+      "battery_used_percent": 3.96,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_012.json",
+      "mission_id": "b100_inspection_012",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 40.38,
+      "path_length_m": 201.9,
+      "battery_used_percent": 4.04,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_013.json",
+      "mission_id": "b100_inspection_013",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 41.17,
+      "path_length_m": 205.85,
+      "battery_used_percent": 4.12,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_014.json",
+      "mission_id": "b100_inspection_014",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.24,
+      "path_length_m": 196.22,
+      "battery_used_percent": 3.92,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_015.json",
+      "mission_id": "b100_inspection_015",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 38.03,
+      "path_length_m": 190.15,
+      "battery_used_percent": 3.8,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_016.json",
+      "mission_id": "b100_inspection_016",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 38.82,
+      "path_length_m": 194.08,
+      "battery_used_percent": 3.88,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_017.json",
+      "mission_id": "b100_inspection_017",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.6,
+      "path_length_m": 198.02,
+      "battery_used_percent": 3.96,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_018.json",
+      "mission_id": "b100_inspection_018",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 40.39,
+      "path_length_m": 201.96,
+      "battery_used_percent": 4.04,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_019.json",
+      "mission_id": "b100_inspection_019",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 41.18,
+      "path_length_m": 205.9,
+      "battery_used_percent": 4.12,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\benchmark100\\inspection\\inspection_020.json",
+      "mission_id": "b100_inspection_020",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 39.97,
+      "path_length_m": 199.85,
+      "battery_used_percent": 4.0,
+      "detected_objects": []
+    }
+  ]
+}

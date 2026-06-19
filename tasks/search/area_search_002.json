@@ -1,0 +1,65 @@
+{
+  "mission_id": "area_search_002",
+  "objective": "Search a rectangular area for person benchmark case 2.",
+  "home": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "constraints": {
+    "max_altitude_m": 30,
+    "max_distance_from_home_m": 300,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -150,
+    "geofence_max_x": 180,
+    "geofence_min_y": -150,
+    "geofence_max_y": 180
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 15
+    },
+    {
+      "type": "SEARCH_AREA",
+      "target_type": "person",
+      "area": {
+        "name": "zone_a",
+        "min_x": 0,
+        "max_x": 70,
+        "min_y": 0,
+        "max_y": 56,
+        "altitude_m": 15,
+        "spacing_m": 20
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "person_search_summary"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "objects": [
+    {
+      "name": "person_2",
+      "type": "person",
+      "position": {
+        "x": 35.0,
+        "y": 28.0,
+        "z": 0
+      },
+      "detection_radius_m": 20
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "original_mission_id": "blocked_goto_001",
+  "success": true,
+  "attempts": [
+    {
+      "attempt": 0,
+      "mission_id": "blocked_goto_001",
+      "success": false,
+      "failure_reason": "path_blocked:crane_1",
+      "inserted_steps": 0,
+      "strategy": "rule",
+      "llm_error": null
+    },
+    {
+      "attempt": 1,
+      "mission_id": "blocked_goto_001",
+      "success": false,
+      "failure_reason": "path_blocked:crane_1",
+      "inserted_steps": 1,
+      "strategy": "llm",
+      "llm_error": null
+    },
+    {
+      "attempt": 2,
+      "mission_id": "blocked_goto_001_replanned_2",
+      "success": false,
+      "failure_reason": "path_blocked:crane_1",
+      "inserted_steps": 2,
+      "strategy": "rule",
+      "llm_error": null
+    },
+    {
+      "attempt": 3,
+      "mission_id": "blocked_goto_001_replanned_2_replanned_3",
+      "success": true,
+      "failure_reason": null,
+      "inserted_steps": 2,
+      "strategy": "rule_fallback",
+      "llm_error": "1 validation error for Mission\nobjective\n  Field required [type=missing, input_value={'mission_id': 'blocked_g...lation', 'human_alert']}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.8/v/missing"
+    }
+  ],
+  "final_mission": {
+    "mission_id": "blocked_goto_001_replanned_2_replanned_3",
+    "objective": "Inspect a target behind a blocked direct path and replan around obstacle 1. | Replanned around obstacle crane_1. | Replanned around obstacle crane_1.",
+    "home": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "constraints": {
+      "max_altitude_m": 30.0,
+      "max_distance_from_home_m": 300.0,
+      "return_battery_percent": 30.0,
+      "requires_human_approval": true,
+      "geofence_min_x": -150.0,
+      "geofence_max_x": 180.0,
+      "geofence_min_y": -150.0,
+      "geofence_max_y": 180.0
+    },
+    "steps": [
+      {
+        "type": "TAKEOFF",
+        "target": null,
+        "area": null,
+        "altitude_m": 10.0,
+        "seconds": null,
+        "label": null,
+        "target_type": null
+      },
+      {
+        "type": "GOTO",
+        "target": {
+          "x": 30.0,
+          "y": 15.0,
+          "z": 10.0
+        },
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "detour_around_crane",
+        "target_type": null
+      },
+      {
+        "type": "GOTO",
+        "target": {
+          "x": 51.20656753708747,
+          "y": 37.355225123624905,
+          "z": 10.0
+        },
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "detour_crane_1_a",
+        "target_type": null
+      },
+      {
+        "type": "GOTO",
+        "target": {
+          "x": 91.20656753708747,
+          "y": 37.355225123624905,
+          "z": 10.0
+        },
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "detour_crane_1_b",
+        "target_type": null
+      },
+      {
+        "type": "GOTO",
+        "target": {
+          "x": 80.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "target",
+        "target_type": null
+      },
+      {
+        "type": "CAPTURE_IMAGE",
+        "target": null,
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "blocked_target",
+        "target_type": null
+      },
+      {
+        "type": "GOTO",
+        "target": {
+          "x": 40.0,
+          "y": -44.0,
+          "z": 10.0
+        },
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "detour_crane_1_a",
+        "target_type": null
+      },
+      {
+        "type": "GOTO",
+        "target": {
+          "x": 0.0,
+          "y": -44.0,
+          "z": 10.0
+        },
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": "detour_crane_1_b",
+        "target_type": null
+      },
+      {
+        "type": "RETURN_HOME",
+        "target": null,
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": null,
+        "target_type": null
+      },
+      {
+        "type": "LAND",
+        "target": null,
+        "area": null,
+        "altitude_m": null,
+        "seconds": null,
+        "label": null,
+        "target_type": null
+      }
+    ],
+    "objects": [],
+    "obstacles": [
+      {
+        "name": "crane_1",
+        "center": {
+          "x": 40.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "radius_m": 14.0,
+        "blocks_altitude_below_m": 30.0
+      }
+    ],
+    "abort_conditions": [
+      "battery_below_reserve",
+      "geofence_violation",
+      "human_abort"
+    ]
+  },
+  "final_result": {
+    "success": true,
+    "mission_id": "blocked_goto_001_replanned_2_replanned_3",
+    "events": [
+      {
+        "time_sec": 2.0,
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "battery_percent": 99.8,
+        "event": "move",
+        "detail": "Moved 10.0 m"
+      },
+      {
+        "time_sec": 2.0,
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "battery_percent": 99.8,
+        "event": "takeoff",
+        "detail": "Altitude 10.0 m"
+      },
+      {
+        "time_sec": 8.71,
+        "position": {
+          "x": 30.0,
+          "y": 15.0,
+          "z": 10.0
+        },
+        "battery_percent": 99.13,
+        "event": "move",
+        "detail": "Moved 33.5 m"
+      },
+      {
+        "time_sec": 14.87,
+        "position": {
+          "x": 51.20656753708747,
+          "y": 37.355225123624905,
+          "z": 10.0
+        },
+        "battery_percent": 98.51,
+        "event": "move",
+        "detail": "Moved 30.8 m"
+      },
+      {
+        "time_sec": 22.87,
+        "position": {
+          "x": 91.20656753708747,
+          "y": 37.355225123624905,
+          "z": 10.0
+        },
+        "battery_percent": 97.71,
+        "event": "move",
+        "detail": "Moved 40.0 m"
+      },
+      {
+        "time_sec": 30.67,
+        "position": {
+          "x": 80.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "battery_percent": 96.93,
+        "event": "move",
+        "detail": "Moved 39.0 m"
+      },
+      {
+        "time_sec": 30.67,
+        "position": {
+          "x": 80.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "battery_percent": 96.93,
+        "event": "image_captured",
+        "detail": "blocked_target"
+      },
+      {
+        "time_sec": 42.56,
+        "position": {
+          "x": 40.0,
+          "y": -44.0,
+          "z": 10.0
+        },
+        "battery_percent": 95.74,
+        "event": "move",
+        "detail": "Moved 59.5 m"
+      },
+      {
+        "time_sec": 50.56,
+        "position": {
+          "x": 0.0,
+          "y": -44.0,
+          "z": 10.0
+        },
+        "battery_percent": 94.94,
+        "event": "move",
+        "detail": "Moved 40.0 m"
+      },
+      {
+        "time_sec": 59.36,
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "battery_percent": 94.06,
+        "event": "move",
+        "detail": "Moved 44.0 m"
+      },
+      {
+        "time_sec": 59.36,
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 10.0
+        },
+        "battery_percent": 94.06,
+        "event": "return_home",
+        "detail": ""
+      },
+      {
+        "time_sec": 61.36,
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "battery_percent": 93.86,
+        "event": "move",
+        "detail": "Moved 10.0 m"
+      },
+      {
+        "time_sec": 61.36,
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "battery_percent": 93.86,
+        "event": "land",
+        "detail": ""
+      }
+    ],
+    "path": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 10.0
+      },
+      {
+        "x": 30.0,
+        "y": 15.0,
+        "z": 10.0
+      },
+      {
+        "x": 51.20656753708747,
+        "y": 37.355225123624905,
+        "z": 10.0
+      },
+      {
+        "x": 91.20656753708747,
+        "y": 37.355225123624905,
+        "z": 10.0
+      },
+      {
+        "x": 80.0,
+        "y": 0.0,
+        "z": 10.0
+      },
+      {
+        "x": 40.0,
+        "y": -44.0,
+        "z": 10.0
+      },
+      {
+        "x": 0.0,
+        "y": -44.0,
+        "z": 10.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 10.0
+      },
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    ],
+    "flight_time_sec": 61.36,
+    "path_length_m": 306.82,
+    "battery_used_percent": 6.14,
+    "safety_violations": 0,
+    "detected_objects": [],
+    "failure_reason": null,
+    "failed_step_index": null,
+    "current_position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  }
+}

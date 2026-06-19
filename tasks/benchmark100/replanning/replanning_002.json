@@ -1,0 +1,55 @@
+{
+  "mission_id": "b100_replanning_002",
+  "objective": "Reach a target behind a blocked path and recover through replanning.",
+  "constraints": {
+    "max_altitude_m": 35,
+    "max_distance_from_home_m": 400,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -200,
+    "geofence_max_x": 220,
+    "geofence_min_y": -200,
+    "geofence_max_y": 220
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 12
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 95,
+        "y": 0,
+        "z": 12
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "blocked_target"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "obstacles": [
+    {
+      "name": "obstacle_2",
+      "center": {
+        "x": 45,
+        "y": 0,
+        "z": 0
+      },
+      "radius_m": 16,
+      "blocks_altitude_below_m": 30
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uav-agentlab"
+version = "0.1.0"
+description = "Execution-centered benchmark and simulation framework for LLM-based UAV mission agents."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "UAV-AgentLab contributors"}]
+license = {text = "Apache-2.0"}
+dependencies = ["pydantic>=2.6", "typer>=0.12", "rich>=13.0", "requests>=2.31", "pillow>=10.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+uavlab = "uav_agentlab.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["uav_agentlab*"]
+
+[tool.setuptools.package-data]
+"uav_agentlab.dashboard" = ["static/*.html"]

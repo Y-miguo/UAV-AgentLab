@@ -1,0 +1,60 @@
+{
+  "mission_id": "b100_search_012",
+  "objective": "Search a rectangular area for person.",
+  "constraints": {
+    "max_altitude_m": 35,
+    "max_distance_from_home_m": 400,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -200,
+    "geofence_max_x": 220,
+    "geofence_min_y": -200,
+    "geofence_max_y": 220
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 16
+    },
+    {
+      "type": "SEARCH_AREA",
+      "target_type": "person",
+      "area": {
+        "name": "search_zone",
+        "min_x": 0,
+        "max_x": 82,
+        "min_y": 0,
+        "max_y": 75,
+        "altitude_m": 16,
+        "spacing_m": 20
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "search_summary"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "objects": [
+    {
+      "name": "person_12",
+      "type": "person",
+      "position": {
+        "x": 45.1,
+        "y": 33.75,
+        "z": 0
+      },
+      "detection_radius_m": 22
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

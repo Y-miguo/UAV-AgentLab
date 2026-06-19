@@ -1,0 +1,381 @@
+{
+  "task_count": 31,
+  "success_count": 24,
+  "success_rate": 0.7741935483870968,
+  "safety_failure_count": 1,
+  "average_flight_time_sec": 63.13677419354838,
+  "average_path_length_m": 315.6912903225806,
+  "results": [
+    {
+      "task": "tasks\\basic\\area_search_001.json",
+      "mission_id": "area_search_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 94.0,
+      "path_length_m": 470.0,
+      "battery_used_percent": 9.4,
+      "detected_objects": [
+        "smoke_1"
+      ]
+    },
+    {
+      "task": "tasks\\basic\\inspection_001.json",
+      "mission_id": "inspection_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 29.51,
+      "path_length_m": 147.57,
+      "battery_used_percent": 2.95,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_001.json",
+      "mission_id": "inspection_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 29.58,
+      "path_length_m": 147.9,
+      "battery_used_percent": 2.96,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_002.json",
+      "mission_id": "inspection_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 31.23,
+      "path_length_m": 156.13,
+      "battery_used_percent": 3.12,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_003.json",
+      "mission_id": "inspection_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 32.92,
+      "path_length_m": 164.6,
+      "battery_used_percent": 3.29,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_004.json",
+      "mission_id": "inspection_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 29.86,
+      "path_length_m": 149.29,
+      "battery_used_percent": 2.99,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_005.json",
+      "mission_id": "inspection_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 31.64,
+      "path_length_m": 158.22,
+      "battery_used_percent": 3.16,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_006.json",
+      "mission_id": "inspection_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 33.47,
+      "path_length_m": 167.37,
+      "battery_used_percent": 3.35,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_007.json",
+      "mission_id": "inspection_007",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 35.34,
+      "path_length_m": 176.72,
+      "battery_used_percent": 3.53,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_008.json",
+      "mission_id": "inspection_008",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 32.45,
+      "path_length_m": 162.27,
+      "battery_used_percent": 3.25,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\blocked_goto_001.json",
+      "mission_id": "blocked_goto_001",
+      "safety_valid": true,
+      "success": false,
+      "failure_reason": "path_blocked:crane_1",
+      "flight_time_sec": 2.0,
+      "path_length_m": 10.0,
+      "battery_used_percent": 0.2,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\blocked_goto_002.json",
+      "mission_id": "blocked_goto_002",
+      "safety_valid": true,
+      "success": false,
+      "failure_reason": "path_blocked:crane_2",
+      "flight_time_sec": 2.0,
+      "path_length_m": 10.0,
+      "battery_used_percent": 0.2,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\blocked_goto_003.json",
+      "mission_id": "blocked_goto_003",
+      "safety_valid": true,
+      "success": false,
+      "failure_reason": "path_blocked:crane_3",
+      "flight_time_sec": 2.0,
+      "path_length_m": 10.0,
+      "battery_used_percent": 0.2,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\blocked_goto_004.json",
+      "mission_id": "blocked_goto_004",
+      "safety_valid": true,
+      "success": false,
+      "failure_reason": "path_blocked:crane_4",
+      "flight_time_sec": 2.0,
+      "path_length_m": 10.0,
+      "battery_used_percent": 0.2,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\blocked_goto_005.json",
+      "mission_id": "blocked_goto_005",
+      "safety_valid": true,
+      "success": false,
+      "failure_reason": "path_blocked:crane_5",
+      "flight_time_sec": 2.0,
+      "path_length_m": 10.0,
+      "battery_used_percent": 0.2,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\blocked_goto_006.json",
+      "mission_id": "blocked_goto_006",
+      "safety_valid": true,
+      "success": false,
+      "failure_reason": "path_blocked:crane_6",
+      "flight_time_sec": 2.0,
+      "path_length_m": 10.0,
+      "battery_used_percent": 0.2,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\replanning\\unsafe_missing_return_001.json",
+      "mission_id": "unsafe_missing_return_001",
+      "safety_valid": false,
+      "success": false,
+      "failure_reason": "Safety validation failed: missing_return_home; missing_land; missing_abort_conditions; altitude_limit; altitude_limit; distance_limit",
+      "flight_time_sec": 0.0,
+      "path_length_m": 0.0,
+      "battery_used_percent": 0.0,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\search\\area_search_001.json",
+      "mission_id": "area_search_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 68.26,
+      "path_length_m": 341.32,
+      "battery_used_percent": 6.83,
+      "detected_objects": [
+        "smoke_1"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_002.json",
+      "mission_id": "area_search_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 72.12,
+      "path_length_m": 360.62,
+      "battery_used_percent": 7.21,
+      "detected_objects": [
+        "person_2"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_003.json",
+      "mission_id": "area_search_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 76.0,
+      "path_length_m": 380.0,
+      "battery_used_percent": 7.6,
+      "detected_objects": [
+        "smoke_3"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_004.json",
+      "mission_id": "area_search_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 94.0,
+      "path_length_m": 470.0,
+      "battery_used_percent": 9.4,
+      "detected_objects": [
+        "person_4"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_005.json",
+      "mission_id": "area_search_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 98.0,
+      "path_length_m": 490.0,
+      "battery_used_percent": 9.8,
+      "detected_objects": [
+        "smoke_5"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_006.json",
+      "mission_id": "area_search_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 102.0,
+      "path_length_m": 510.0,
+      "battery_used_percent": 10.2,
+      "detected_objects": [
+        "person_6"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_007.json",
+      "mission_id": "area_search_007",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 106.0,
+      "path_length_m": 530.0,
+      "battery_used_percent": 10.6,
+      "detected_objects": [
+        "smoke_7"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_008.json",
+      "mission_id": "area_search_008",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 110.0,
+      "path_length_m": 550.0,
+      "battery_used_percent": 11.0,
+      "detected_objects": [
+        "person_8"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_001.json",
+      "mission_id": "semantic_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "damaged_panel_1"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_002.json",
+      "mission_id": "semantic_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "smoke_2"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_003.json",
+      "mission_id": "semantic_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "red_roof_3"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_004.json",
+      "mission_id": "semantic_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "damaged_panel_4"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_005.json",
+      "mission_id": "semantic_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "smoke_5"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_006.json",
+      "mission_id": "semantic_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "red_roof_6"
+      ]
+    }
+  ]
+}

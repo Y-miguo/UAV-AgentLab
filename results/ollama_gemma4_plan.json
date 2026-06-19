@@ -1,0 +1,120 @@
+{
+  "mission_id": "inspect_points_abc",
+  "objective": "Inspect points A, B, and C and take photos.",
+  "home": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "constraints": {
+    "max_altitude_m": 30.0,
+    "max_distance_from_home_m": 300.0,
+    "return_battery_percent": 30.0,
+    "requires_human_approval": true,
+    "geofence_min_x": -300.0,
+    "geofence_max_x": 300.0,
+    "geofence_min_y": -300.0,
+    "geofence_max_y": 300.0
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "target": null,
+      "area": null,
+      "altitude_m": 10.0,
+      "seconds": null,
+      "label": null,
+      "target_type": null
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 10.0,
+        "y": 5.0,
+        "z": 10.0
+      },
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": null,
+      "target_type": null
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "target": null,
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": "point_a",
+      "target_type": null
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 20.0,
+        "y": 10.0,
+        "z": 10.0
+      },
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": null,
+      "target_type": null
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "target": null,
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": "point_b",
+      "target_type": null
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 30.0,
+        "y": 15.0,
+        "z": 10.0
+      },
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": null,
+      "target_type": null
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "target": null,
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": "point_c",
+      "target_type": null
+    },
+    {
+      "type": "RETURN_HOME",
+      "target": null,
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": null,
+      "target_type": null
+    },
+    {
+      "type": "LAND",
+      "target": null,
+      "area": null,
+      "altitude_m": null,
+      "seconds": null,
+      "label": null,
+      "target_type": null
+    }
+  ],
+  "objects": [],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

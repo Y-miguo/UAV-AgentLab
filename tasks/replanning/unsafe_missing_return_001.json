@@ -1,0 +1,12 @@
+{
+  "mission_id": "unsafe_missing_return_001",
+  "objective": "An intentionally unsafe task used to verify safety validation.",
+  "home": {"x": 0, "y": 0, "z": 0},
+  "constraints": {"max_altitude_m": 20, "max_distance_from_home_m": 100, "return_battery_percent": 30, "requires_human_approval": true},
+  "steps": [
+    {"type": "TAKEOFF", "altitude_m": 25},
+    {"type": "GOTO", "target": {"x": 120, "y": 0, "z": 25}},
+    {"type": "CAPTURE_IMAGE", "label": "unsafe_point"}
+  ],
+  "abort_conditions": []
+}

@@ -1,0 +1,81 @@
+﻿prompt_index,name,provider,model,parsed,safety_valid,success,failure_reason,flight_time_sec,path_length_m,error,prompt
+0,rule,rule,,True,True,True,,29.51,147.57,,巡检 A、B、C 三个点，每个点拍照，然后返回降落。最大高度 30 米。
+0,ollama:gemma4:12b,ollama,gemma4:12b,True,True,True,,64.0,320.0,,巡检 A、B、C 三个点，每个点拍照，然后返回降落。最大高度 30 米。
+0,ollama:qwen2.5:3b,ollama,qwen2.5:3b,False,False,False,,,,"2 validation errors for Mission
+steps.3.type
+  Input should be 'TAKEOFF', 'GOTO', 'SEARCH_AREA', 'CAPTURE_IMAGE', 'HOVER', 'RETURN_HOME', 'LAND' or 'ABORT' [type=literal_error, input_value='GO_TO_HOME', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.8/v/literal_error
+steps.7.type
+  Input should be 'TAKEOFF', 'GOTO', 'SEARCH_AREA', 'CAPTURE_IMAGE', 'HOVER', 'RETURN_HOME', 'LAND' or 'ABORT' [type=literal_error, input_value='GO_TO_HOME', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.8/v/literal_error",巡检 A、B、C 三个点，每个点拍照，然后返回降落。最大高度 30 米。
+0,ollama:deepseek-r1:1.5b,ollama,deepseek-r1:1.5b,True,False,False,Safety validation failed: missing_return_home; missing_land,0.0,0.0,,巡检 A、B、C 三个点，每个点拍照，然后返回降落。最大高度 30 米。
+1,rule,rule,,True,True,True,,94.0,470.0,,搜索矩形区域内是否有烟雾，发现后拍照并返回。
+1,ollama:gemma4:12b,ollama,gemma4:12b,False,False,False,,,,"5 validation errors for Mission
+steps.2.area.name
+  Field required [type=missing, input_value={'x_min': 0, 'y_min': 0, ...max': 100, 'y_max': 100}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+steps.2.area.min_x
+  Field required [type=missing, input_value={'x_min': 0, 'y_min': 0, ...max': 100, 'y_max': 100}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+steps.2.area.max_x
+  Field required [type=missing, input_value={'x_min': 0, 'y_min': 0, ...max': 100, 'y_max': 100}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+steps.2.area.min_y
+  Field required [type=missing, input_value={'x_min': 0, 'y_min': 0, ...max': 100, 'y_max': 100}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+steps.2.area.max_y
+  Field required [type=missing, input_value={'x_min': 0, 'y_min': 0, ...max': 100, 'y_max': 100}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing",搜索矩形区域内是否有烟雾，发现后拍照并返回。
+1,ollama:qwen2.5:3b,ollama,qwen2.5:3b,False,False,False,,,,"1 validation error for Mission
+steps.1
+  Value error, SEARCH_AREA requires area [type=value_error, input_value={'type': 'SEARCH_AREA', '..._max': 10, 'y_max': 10}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/value_error",搜索矩形区域内是否有烟雾，发现后拍照并返回。
+1,ollama:deepseek-r1:1.5b,ollama,deepseek-r1:1.5b,False,False,False,,,,"1 validation error for Mission
+steps.3.type
+  Input should be 'TAKEOFF', 'GOTO', 'SEARCH_AREA', 'CAPTURE_IMAGE', 'HOVER', 'RETURN_HOME', 'LAND' or 'ABORT' [type=literal_error, input_value='GOTTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.8/v/literal_error",搜索矩形区域内是否有烟雾，发现后拍照并返回。
+2,rule,rule,,True,True,True,,29.51,147.57,,巡检工地，重点检查塔吊和材料区，最后返回起点。
+2,ollama:gemma4:12b,ollama,gemma4:12b,False,False,False,,,,"1 validation error for Mission
+steps.5
+  Value error, HOVER requires seconds [type=value_error, input_value={'type': 'HOVER', 'duration_sec': 30}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/value_error",巡检工地，重点检查塔吊和材料区，最后返回起点。
+2,ollama:qwen2.5:3b,ollama,qwen2.5:3b,True,False,False,Safety validation failed: missing_land,0.0,0.0,,巡检工地，重点检查塔吊和材料区，最后返回起点。
+2,ollama:deepseek-r1:1.5b,ollama,deepseek-r1:1.5b,True,True,True,,12.0,60.0,,巡检工地，重点检查塔吊和材料区，最后返回起点。
+3,rule,rule,,True,True,True,,94.0,470.0,,搜索园区里穿红衣服的人，发现后拍照并降落。
+3,ollama:gemma4:12b,ollama,gemma4:12b,False,False,False,,,,"1 validation error for Mission
+steps.2
+  Value error, SEARCH_AREA requires area [type=value_error, input_value={'type': 'SEARCH_AREA', 'label': 'campus_area'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/value_error",搜索园区里穿红衣服的人，发现后拍照并降落。
+3,ollama:qwen2.5:3b,ollama,qwen2.5:3b,False,False,False,,,,"1 validation error for Mission
+steps.2.area.name
+  Field required [type=missing, input_value={'min_x': -10, 'max_x': 0...'min_y': -2, 'max_y': 2}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing",搜索园区里穿红衣服的人，发现后拍照并降落。
+3,ollama:deepseek-r1:1.5b,ollama,deepseek-r1:1.5b,True,True,True,,12.0,60.0,,搜索园区里穿红衣服的人，发现后拍照并降落。
+4,rule,rule,,True,True,True,,29.51,147.57,,飞到三个目标点，避开限制高度，完成后返航。
+4,ollama:gemma4:12b,ollama,gemma4:12b,False,False,False,,,,"3 validation errors for Mission
+mission_id
+  Field required [type=missing, input_value={'thought': 'The user wan...ion"", ""human_abort""]}]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+objective
+  Field required [type=missing, input_value={'thought': 'The user wan...ion"", ""human_abort""]}]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+steps
+  Field required [type=missing, input_value={'thought': 'The user wan...ion"", ""human_abort""]}]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing",飞到三个目标点，避开限制高度，完成后返航。
+4,ollama:qwen2.5:3b,ollama,qwen2.5:3b,True,False,False,Safety validation failed: missing_land,0.0,0.0,,飞到三个目标点，避开限制高度，完成后返航。
+4,ollama:deepseek-r1:1.5b,ollama,deepseek-r1:1.5b,False,False,False,,,,"5 validation errors for Mission
+steps.3
+  Value error, HOVER requires seconds [type=value_error, input_value={'type': 'HOVER', 'altitude_m': 5}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/value_error
+steps.6.type
+  Input should be 'TAKEOFF', 'GOTO', 'SEARCH_AREA', 'CAPTURE_IMAGE', 'HOVER', 'RETURN_HOME', 'LAND' or 'ABORT' [type=literal_error, input_value='GOFER', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.8/v/literal_error
+steps.7.type
+  Input should be 'TAKEOFF', 'GOTO', 'SEARCH_AREA', 'CAPTURE_IMAGE', 'HOVER', 'RETURN_HOME', 'LAND' or 'ABORT' [type=literal_error, input_value='LANDED', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.8/v/literal_error
+steps.8.type
+  Field required [type=missing, input_value={' abort_conditions': ['b...lation', 'human_abort']}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.8/v/missing
+steps.9
+  Input should be a valid dictionary or instance of MissionStep [type=model_type, input_value=',', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.8/v/model_type",飞到三个目标点，避开限制高度，完成后返航。

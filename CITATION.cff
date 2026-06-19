@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "UAV-AgentLab: An Execution-Centered Benchmark and Simulation Framework for LLM-based UAV Mission Agents"
+message: "If you use UAV-AgentLab in your research, please cite this project."
+type: software
+authors:
+  - name: "UAV-AgentLab Contributors"
+repository-code: "https://github.com/your-org/uav-agentlab"
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-06-09

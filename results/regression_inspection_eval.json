@@ -1,0 +1,98 @@
+{
+  "task_count": 8,
+  "success_count": 8,
+  "success_rate": 1.0,
+  "safety_failure_count": 0,
+  "average_flight_time_sec": 32.06125,
+  "average_path_length_m": 160.3125,
+  "results": [
+    {
+      "task": "tasks\\inspection\\inspection_001.json",
+      "mission_id": "inspection_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 29.58,
+      "path_length_m": 147.9,
+      "battery_used_percent": 2.96,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_002.json",
+      "mission_id": "inspection_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 31.23,
+      "path_length_m": 156.13,
+      "battery_used_percent": 3.12,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_003.json",
+      "mission_id": "inspection_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 32.92,
+      "path_length_m": 164.6,
+      "battery_used_percent": 3.29,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_004.json",
+      "mission_id": "inspection_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 29.86,
+      "path_length_m": 149.29,
+      "battery_used_percent": 2.99,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_005.json",
+      "mission_id": "inspection_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 31.64,
+      "path_length_m": 158.22,
+      "battery_used_percent": 3.16,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_006.json",
+      "mission_id": "inspection_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 33.47,
+      "path_length_m": 167.37,
+      "battery_used_percent": 3.35,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_007.json",
+      "mission_id": "inspection_007",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 35.34,
+      "path_length_m": 176.72,
+      "battery_used_percent": 3.53,
+      "detected_objects": []
+    },
+    {
+      "task": "tasks\\inspection\\inspection_008.json",
+      "mission_id": "inspection_008",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 32.45,
+      "path_length_m": 162.27,
+      "battery_used_percent": 3.25,
+      "detected_objects": []
+    }
+  ]
+}

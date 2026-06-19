@@ -1,0 +1,26 @@
+[
+  {
+    "name": "rule",
+    "provider": "rule",
+    "model": null,
+    "parsed": true,
+    "safety_valid": true,
+    "success": true,
+    "failure_reason": null,
+    "flight_time_sec": 29.51,
+    "path_length_m": 147.57,
+    "error": null
+  },
+  {
+    "name": "ollama:gemma4:12b",
+    "provider": "ollama",
+    "model": "gemma4:12b",
+    "parsed": true,
+    "safety_valid": true,
+    "success": true,
+    "failure_reason": null,
+    "flight_time_sec": 18.0,
+    "path_length_m": 90.0,
+    "error": null
+  }
+]

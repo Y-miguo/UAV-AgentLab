@@ -1,0 +1,119 @@
+{
+  "tasks": [
+    {
+      "path": "tasks/basic/area_search_001.json"
+    },
+    {
+      "path": "tasks/basic/inspection_001.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_001.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_002.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_003.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_004.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_005.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_006.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_007.json"
+    },
+    {
+      "path": "tasks/inspection/inspection_008.json"
+    },
+    {
+      "path": "tasks/replanning/blocked_goto_001.json"
+    },
+    {
+      "path": "tasks/replanning/blocked_goto_002.json"
+    },
+    {
+      "path": "tasks/replanning/blocked_goto_003.json"
+    },
+    {
+      "path": "tasks/replanning/blocked_goto_004.json"
+    },
+    {
+      "path": "tasks/replanning/blocked_goto_005.json"
+    },
+    {
+      "path": "tasks/replanning/blocked_goto_006.json"
+    },
+    {
+      "path": "tasks/replanning/unsafe_missing_return_001.json"
+    },
+    {
+      "path": "tasks/search/area_search_001.json"
+    },
+    {
+      "path": "tasks/search/area_search_002.json"
+    },
+    {
+      "path": "tasks/search/area_search_003.json"
+    },
+    {
+      "path": "tasks/search/area_search_004.json"
+    },
+    {
+      "path": "tasks/search/area_search_005.json"
+    },
+    {
+      "path": "tasks/search/area_search_006.json"
+    },
+    {
+      "path": "tasks/search/area_search_007.json"
+    },
+    {
+      "path": "tasks/search/area_search_008.json"
+    },
+    {
+      "path": "tasks/semantic/semantic_001.json"
+    },
+    {
+      "path": "tasks/semantic/semantic_002.json"
+    },
+    {
+      "path": "tasks/semantic/semantic_003.json"
+    },
+    {
+      "path": "tasks/semantic/semantic_004.json"
+    },
+    {
+      "path": "tasks/semantic/semantic_005.json"
+    },
+    {
+      "path": "tasks/semantic/semantic_006.json"
+    }
+  ],
+  "suites": [
+    {
+      "name": "basic",
+      "count": 2
+    },
+    {
+      "name": "inspection",
+      "count": 8
+    },
+    {
+      "name": "replanning",
+      "count": 7
+    },
+    {
+      "name": "search",
+      "count": 8
+    },
+    {
+      "name": "semantic",
+      "count": 6
+    }
+  ]
+}

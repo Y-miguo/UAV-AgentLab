@@ -1,0 +1,72 @@
+{
+  "mission_id": "inspection_006",
+  "objective": "Inspect three infrastructure points for benchmark case 6.",
+  "home": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "constraints": {
+    "max_altitude_m": 30,
+    "max_distance_from_home_m": 300,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -150,
+    "geofence_max_x": 180,
+    "geofence_min_y": -150,
+    "geofence_max_y": 180
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 14
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 38,
+        "y": 0,
+        "z": 14
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "point_a"
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 52,
+        "y": 12,
+        "z": 14
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "point_b"
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 55,
+        "y": -14,
+        "z": 14
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "point_c"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

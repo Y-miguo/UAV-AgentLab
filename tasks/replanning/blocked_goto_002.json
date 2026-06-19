@@ -1,0 +1,60 @@
+{
+  "mission_id": "blocked_goto_002",
+  "objective": "Inspect a target behind a blocked direct path and replan around obstacle 2.",
+  "home": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "constraints": {
+    "max_altitude_m": 30,
+    "max_distance_from_home_m": 300,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -150,
+    "geofence_max_x": 180,
+    "geofence_min_y": -150,
+    "geofence_max_y": 180
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 10
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 80,
+        "y": 8,
+        "z": 10
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "blocked_target"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "obstacles": [
+    {
+      "name": "crane_2",
+      "center": {
+        "x": 40,
+        "y": 8,
+        "z": 0
+      },
+      "radius_m": 14,
+      "blocks_altitude_below_m": 30
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

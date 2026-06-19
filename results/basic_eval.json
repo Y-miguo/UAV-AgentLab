@@ -1,0 +1,34 @@
+{
+  "task_count": 2,
+  "success_count": 2,
+  "success_rate": 1.0,
+  "safety_failure_count": 0,
+  "average_flight_time_sec": 61.755,
+  "average_path_length_m": 308.78499999999997,
+  "results": [
+    {
+      "task": "tasks\\basic\\area_search_001.json",
+      "mission_id": "area_search_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 94.0,
+      "path_length_m": 470.0,
+      "battery_used_percent": 9.4,
+      "detected_objects": [
+        "smoke_1"
+      ]
+    },
+    {
+      "task": "tasks\\basic\\inspection_001.json",
+      "mission_id": "inspection_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 29.51,
+      "path_length_m": 147.57,
+      "battery_used_percent": 2.95,
+      "detected_objects": []
+    }
+  ]
+}

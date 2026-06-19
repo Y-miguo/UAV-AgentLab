@@ -1,0 +1,88 @@
+{
+  "task_count": 6,
+  "success_count": 6,
+  "success_rate": 1.0,
+  "safety_failure_count": 0,
+  "average_flight_time_sec": 139.80999999999997,
+  "average_path_length_m": 699.07,
+  "results": [
+    {
+      "task": "tasks\\semantic\\semantic_001.json",
+      "mission_id": "semantic_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "damaged_panel_1"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_002.json",
+      "mission_id": "semantic_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "smoke_2"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_003.json",
+      "mission_id": "semantic_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "red_roof_3"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_004.json",
+      "mission_id": "semantic_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "damaged_panel_4"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_005.json",
+      "mission_id": "semantic_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "smoke_5"
+      ]
+    },
+    {
+      "task": "tasks\\semantic\\semantic_006.json",
+      "mission_id": "semantic_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 139.81,
+      "path_length_m": 699.07,
+      "battery_used_percent": 13.98,
+      "detected_objects": [
+        "red_roof_6"
+      ]
+    }
+  ]
+}

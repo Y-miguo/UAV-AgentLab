@@ -1,0 +1,258 @@
+{
+  "success": true,
+  "mission_id": "area_search_001",
+  "events": [
+    {
+      "time_sec": 3.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 15.0
+      },
+      "battery_percent": 99.7,
+      "event": "move",
+      "detail": "Moved 15.0 m"
+    },
+    {
+      "time_sec": 3.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 15.0
+      },
+      "battery_percent": 99.7,
+      "event": "takeoff",
+      "detail": "Altitude 15.0 m"
+    },
+    {
+      "time_sec": 3.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 15.0
+      },
+      "battery_percent": 99.7,
+      "event": "move",
+      "detail": "Moved 0.0 m"
+    },
+    {
+      "time_sec": 19.0,
+      "position": {
+        "x": 80.0,
+        "y": 0.0,
+        "z": 15.0
+      },
+      "battery_percent": 98.1,
+      "event": "move",
+      "detail": "Moved 80.0 m"
+    },
+    {
+      "time_sec": 23.0,
+      "position": {
+        "x": 80.0,
+        "y": 20.0,
+        "z": 15.0
+      },
+      "battery_percent": 97.7,
+      "event": "move",
+      "detail": "Moved 20.0 m"
+    },
+    {
+      "time_sec": 39.0,
+      "position": {
+        "x": 0.0,
+        "y": 20.0,
+        "z": 15.0
+      },
+      "battery_percent": 96.1,
+      "event": "move",
+      "detail": "Moved 80.0 m"
+    },
+    {
+      "time_sec": 43.0,
+      "position": {
+        "x": 0.0,
+        "y": 40.0,
+        "z": 15.0
+      },
+      "battery_percent": 95.7,
+      "event": "move",
+      "detail": "Moved 20.0 m"
+    },
+    {
+      "time_sec": 59.0,
+      "position": {
+        "x": 80.0,
+        "y": 40.0,
+        "z": 15.0
+      },
+      "battery_percent": 94.1,
+      "event": "move",
+      "detail": "Moved 80.0 m"
+    },
+    {
+      "time_sec": 59.0,
+      "position": {
+        "x": 80.0,
+        "y": 40.0,
+        "z": 15.0
+      },
+      "battery_percent": 94.1,
+      "event": "object_detected",
+      "detail": "smoke:smoke_1"
+    },
+    {
+      "time_sec": 63.0,
+      "position": {
+        "x": 80.0,
+        "y": 60.0,
+        "z": 15.0
+      },
+      "battery_percent": 93.7,
+      "event": "move",
+      "detail": "Moved 20.0 m"
+    },
+    {
+      "time_sec": 79.0,
+      "position": {
+        "x": 0.0,
+        "y": 60.0,
+        "z": 15.0
+      },
+      "battery_percent": 92.1,
+      "event": "move",
+      "detail": "Moved 80.0 m"
+    },
+    {
+      "time_sec": 79.0,
+      "position": {
+        "x": 0.0,
+        "y": 60.0,
+        "z": 15.0
+      },
+      "battery_percent": 92.1,
+      "event": "image_captured",
+      "detail": "smoke_search_summary"
+    },
+    {
+      "time_sec": 91.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 15.0
+      },
+      "battery_percent": 90.9,
+      "event": "move",
+      "detail": "Moved 60.0 m"
+    },
+    {
+      "time_sec": 91.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 15.0
+      },
+      "battery_percent": 90.9,
+      "event": "return_home",
+      "detail": ""
+    },
+    {
+      "time_sec": 94.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "battery_percent": 90.6,
+      "event": "move",
+      "detail": "Moved 15.0 m"
+    },
+    {
+      "time_sec": 94.0,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "battery_percent": 90.6,
+      "event": "land",
+      "detail": ""
+    }
+  ],
+  "path": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 15.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 15.0
+    },
+    {
+      "x": 80.0,
+      "y": 0.0,
+      "z": 15.0
+    },
+    {
+      "x": 80.0,
+      "y": 20.0,
+      "z": 15.0
+    },
+    {
+      "x": 0.0,
+      "y": 20.0,
+      "z": 15.0
+    },
+    {
+      "x": 0.0,
+      "y": 40.0,
+      "z": 15.0
+    },
+    {
+      "x": 80.0,
+      "y": 40.0,
+      "z": 15.0
+    },
+    {
+      "x": 80.0,
+      "y": 60.0,
+      "z": 15.0
+    },
+    {
+      "x": 0.0,
+      "y": 60.0,
+      "z": 15.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 15.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "flight_time_sec": 94.0,
+  "path_length_m": 470.0,
+  "battery_used_percent": 9.4,
+  "safety_violations": 0,
+  "detected_objects": [
+    "smoke_1"
+  ],
+  "failure_reason": null,
+  "failed_step_index": null,
+  "current_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  }
+}

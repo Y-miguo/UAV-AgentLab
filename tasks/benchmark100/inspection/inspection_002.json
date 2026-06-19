@@ -1,0 +1,79 @@
+{
+  "mission_id": "b100_inspection_002",
+  "objective": "Inspect multiple infrastructure waypoints and return home.",
+  "constraints": {
+    "max_altitude_m": 35,
+    "max_distance_from_home_m": 400,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -200,
+    "geofence_max_x": 220,
+    "geofence_min_y": -200,
+    "geofence_max_y": 220
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 12
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 22,
+        "y": -8,
+        "z": 12
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "inspection_0"
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 40,
+        "y": 8,
+        "z": 12
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "inspection_1"
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 58,
+        "y": -8,
+        "z": 12
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "inspection_2"
+    },
+    {
+      "type": "GOTO",
+      "target": {
+        "x": 76,
+        "y": 8,
+        "z": 12
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "inspection_3"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "category": "model",
+    "name": "rule",
+    "score": 1.0,
+    "parse_rate": 1.0,
+    "safety_rate": 1.0
+  },
+  {
+    "category": "replanning_strategy",
+    "name": "replanning:replan_hybrid",
+    "score": 0.8571428571428571,
+    "parse_rate": null,
+    "safety_rate": 0.8571428571428571
+  },
+  {
+    "category": "replanning_strategy",
+    "name": "replanning:replan_rule",
+    "score": 0.8571428571428571,
+    "parse_rate": null,
+    "safety_rate": 0.8571428571428571
+  },
+  {
+    "category": "model",
+    "name": "ollama:deepseek-r1:1.5b",
+    "score": 0.4,
+    "parse_rate": 0.6,
+    "safety_rate": 0.4
+  },
+  {
+    "category": "model",
+    "name": "ollama:gemma4:12b",
+    "score": 0.2,
+    "parse_rate": 0.2,
+    "safety_rate": 0.2
+  },
+  {
+    "category": "model",
+    "name": "ollama:qwen2.5:3b",
+    "score": 0.0,
+    "parse_rate": 0.4,
+    "safety_rate": 0.0
+  },
+  {
+    "category": "replanning_strategy",
+    "name": "replanning:standard",
+    "score": 0.0,
+    "parse_rate": null,
+    "safety_rate": 0.8571428571428571
+  },
+  {
+    "category": "replanning_strategy",
+    "name": "replanning:unsafe",
+    "score": 0.0,
+    "parse_rate": null,
+    "safety_rate": 0.8571428571428571
+  }
+]

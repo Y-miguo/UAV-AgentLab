@@ -1,0 +1,60 @@
+{
+  "mission_id": "b100_semantic_011",
+  "objective": "Find semantic target smoke, capture evidence, and return.",
+  "constraints": {
+    "max_altitude_m": 35,
+    "max_distance_from_home_m": 400,
+    "return_battery_percent": 30,
+    "requires_human_approval": true,
+    "geofence_min_x": -200,
+    "geofence_max_x": 220,
+    "geofence_min_y": -200,
+    "geofence_max_y": 220
+  },
+  "steps": [
+    {
+      "type": "TAKEOFF",
+      "altitude_m": 18
+    },
+    {
+      "type": "SEARCH_AREA",
+      "target_type": "smoke",
+      "area": {
+        "name": "semantic_zone",
+        "min_x": 5,
+        "max_x": 115,
+        "min_y": -30,
+        "max_y": 80,
+        "altitude_m": 18,
+        "spacing_m": 22
+      }
+    },
+    {
+      "type": "CAPTURE_IMAGE",
+      "label": "smoke_evidence"
+    },
+    {
+      "type": "RETURN_HOME"
+    },
+    {
+      "type": "LAND"
+    }
+  ],
+  "objects": [
+    {
+      "name": "smoke_11",
+      "type": "smoke",
+      "position": {
+        "x": 71,
+        "y": 36,
+        "z": 0
+      },
+      "detection_radius_m": 20
+    }
+  ],
+  "abort_conditions": [
+    "battery_below_reserve",
+    "geofence_violation",
+    "human_abort"
+  ]
+}

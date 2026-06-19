@@ -1,0 +1,38 @@
+[
+  {
+    "name": "rule",
+    "provider": "rule",
+    "model": null,
+    "parsed": true,
+    "safety_valid": true,
+    "success": true,
+    "failure_reason": null,
+    "flight_time_sec": 29.51,
+    "path_length_m": 147.57,
+    "error": null
+  },
+  {
+    "name": "ollama:gemma4:12b",
+    "provider": "ollama",
+    "model": "gemma4:12b",
+    "parsed": true,
+    "safety_valid": true,
+    "success": true,
+    "failure_reason": null,
+    "flight_time_sec": 22.97,
+    "path_length_m": 114.85,
+    "error": null
+  },
+  {
+    "name": "ollama:qwen2.5:3b",
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "parsed": true,
+    "safety_valid": false,
+    "success": false,
+    "failure_reason": "Safety validation failed: missing_land",
+    "flight_time_sec": 0.0,
+    "path_length_m": 0.0,
+    "error": null
+  }
+]

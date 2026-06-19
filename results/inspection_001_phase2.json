@@ -1,0 +1,187 @@
+{
+  "success": true,
+  "mission_id": "inspection_001",
+  "events": [
+    {
+      "time_sec": 2.2,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 11.0
+      },
+      "battery_percent": 99.78,
+      "event": "move",
+      "detail": "Moved 11.0 m"
+    },
+    {
+      "time_sec": 2.2,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 11.0
+      },
+      "battery_percent": 99.78,
+      "event": "takeoff",
+      "detail": "Altitude 11.0 m"
+    },
+    {
+      "time_sec": 6.8,
+      "position": {
+        "x": 23.0,
+        "y": 0.0,
+        "z": 11.0
+      },
+      "battery_percent": 99.32,
+      "event": "move",
+      "detail": "Moved 23.0 m"
+    },
+    {
+      "time_sec": 6.8,
+      "position": {
+        "x": 23.0,
+        "y": 0.0,
+        "z": 11.0
+      },
+      "battery_percent": 99.32,
+      "event": "image_captured",
+      "detail": "point_a"
+    },
+    {
+      "time_sec": 11.29,
+      "position": {
+        "x": 42.0,
+        "y": 12.0,
+        "z": 11.0
+      },
+      "battery_percent": 98.87,
+      "event": "move",
+      "detail": "Moved 22.5 m"
+    },
+    {
+      "time_sec": 11.29,
+      "position": {
+        "x": 42.0,
+        "y": 12.0,
+        "z": 11.0
+      },
+      "battery_percent": 98.87,
+      "event": "image_captured",
+      "detail": "point_b"
+    },
+    {
+      "time_sec": 16.23,
+      "position": {
+        "x": 55.0,
+        "y": -9.0,
+        "z": 11.0
+      },
+      "battery_percent": 98.38,
+      "event": "move",
+      "detail": "Moved 24.7 m"
+    },
+    {
+      "time_sec": 16.23,
+      "position": {
+        "x": 55.0,
+        "y": -9.0,
+        "z": 11.0
+      },
+      "battery_percent": 98.38,
+      "event": "image_captured",
+      "detail": "point_c"
+    },
+    {
+      "time_sec": 27.38,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 11.0
+      },
+      "battery_percent": 97.26,
+      "event": "move",
+      "detail": "Moved 55.7 m"
+    },
+    {
+      "time_sec": 27.38,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 11.0
+      },
+      "battery_percent": 97.26,
+      "event": "return_home",
+      "detail": ""
+    },
+    {
+      "time_sec": 29.58,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "battery_percent": 97.04,
+      "event": "move",
+      "detail": "Moved 11.0 m"
+    },
+    {
+      "time_sec": 29.58,
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "battery_percent": 97.04,
+      "event": "land",
+      "detail": ""
+    }
+  ],
+  "path": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 11.0
+    },
+    {
+      "x": 23.0,
+      "y": 0.0,
+      "z": 11.0
+    },
+    {
+      "x": 42.0,
+      "y": 12.0,
+      "z": 11.0
+    },
+    {
+      "x": 55.0,
+      "y": -9.0,
+      "z": 11.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 11.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  ],
+  "flight_time_sec": 29.58,
+  "path_length_m": 147.9,
+  "battery_used_percent": 2.96,
+  "safety_violations": 0,
+  "detected_objects": [],
+  "failure_reason": null,
+  "failed_step_index": null,
+  "current_position": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  }
+}

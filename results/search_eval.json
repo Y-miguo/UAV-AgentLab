@@ -1,0 +1,114 @@
+{
+  "task_count": 8,
+  "success_count": 8,
+  "success_rate": 1.0,
+  "safety_failure_count": 0,
+  "average_flight_time_sec": 90.7975,
+  "average_path_length_m": 453.9925,
+  "results": [
+    {
+      "task": "tasks\\search\\area_search_001.json",
+      "mission_id": "area_search_001",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 68.26,
+      "path_length_m": 341.32,
+      "battery_used_percent": 6.83,
+      "detected_objects": [
+        "smoke_1"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_002.json",
+      "mission_id": "area_search_002",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 72.12,
+      "path_length_m": 360.62,
+      "battery_used_percent": 7.21,
+      "detected_objects": [
+        "person_2"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_003.json",
+      "mission_id": "area_search_003",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 76.0,
+      "path_length_m": 380.0,
+      "battery_used_percent": 7.6,
+      "detected_objects": [
+        "smoke_3"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_004.json",
+      "mission_id": "area_search_004",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 94.0,
+      "path_length_m": 470.0,
+      "battery_used_percent": 9.4,
+      "detected_objects": [
+        "person_4"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_005.json",
+      "mission_id": "area_search_005",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 98.0,
+      "path_length_m": 490.0,
+      "battery_used_percent": 9.8,
+      "detected_objects": [
+        "smoke_5"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_006.json",
+      "mission_id": "area_search_006",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 102.0,
+      "path_length_m": 510.0,
+      "battery_used_percent": 10.2,
+      "detected_objects": [
+        "person_6"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_007.json",
+      "mission_id": "area_search_007",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 106.0,
+      "path_length_m": 530.0,
+      "battery_used_percent": 10.6,
+      "detected_objects": [
+        "smoke_7"
+      ]
+    },
+    {
+      "task": "tasks\\search\\area_search_008.json",
+      "mission_id": "area_search_008",
+      "safety_valid": true,
+      "success": true,
+      "failure_reason": null,
+      "flight_time_sec": 110.0,
+      "path_length_m": 550.0,
+      "battery_used_percent": 11.0,
+      "detected_objects": [
+        "person_8"
+      ]
+    }
+  ]
+}
